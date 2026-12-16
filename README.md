@@ -41,6 +41,18 @@ These are captures of the original Next.js admin interface running in an isolate
 
 ![Email queue dashboard](screenshots/04-email-dashboard.png)
 
+### Call analysis and transcript
+
+![Call analysis and transcript](screenshots/06-call-analysis.png)
+
+### Voice agent settings and prompt
+
+![Voice agent settings and prompt](screenshots/07-agent-configuration.png)
+
+### RSS source management
+
+![RSS source management](screenshots/08-news-sources.png)
+
 ## Architecture
 
 ```mermaid
