@@ -17,6 +17,30 @@ EazyInWay combines a transportation marketplace with an administrative system fo
 - News collection, duplicate detection, AI-assisted draft generation, editorial review and publication.
 - Social content tools, business listings, verification, moderation and analytics.
 
+## Application screenshots
+
+These are captures of the original Next.js admin interface running in an isolated local demonstration with synthetic API responses and an offline font fallback. All contact details, article titles, activity counts and costs shown are fictional examples, not production results. Outbound network requests and write operations were blocked during the browser demo; no actual calls, emails or AI requests were made.
+
+### Administrative workspace
+
+![Admin overview](screenshots/01-admin-dashboard.png)
+
+### AI voice outreach and budget controls
+
+![Voice outreach dashboard](screenshots/03-voice-outreach.png)
+
+### Call history and manual dialer
+
+![Call history](screenshots/05-call-history.png)
+
+![Filled demonstration dialer](screenshots/05-dialer.png)
+
+### News and email workflows
+
+![News editorial workflow](screenshots/02-news-pipeline.png)
+
+![Email queue dashboard](screenshots/04-email-dashboard.png)
+
 ## Architecture
 
 ```mermaid
