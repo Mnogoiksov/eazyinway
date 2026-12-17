@@ -15,11 +15,23 @@ EazyInWay combines a transportation marketplace with an administrative system fo
 - Webhook processing of call status, transcripts, summaries and collected contact information.
 - Conditional email follow-up workflows and administration of email queues and templates.
 - News collection, duplicate detection, AI-assisted draft generation, editorial review and publication.
-- Social content tools, business listings, verification, moderation and analytics.
+- AI-assisted social content composition from news, blog posts, businesses, listings or custom topics; tone selection, alternate draft, Instagram-specific caption and hashtag suggestions.
+- One-click distribution to selected Facebook, LinkedIn and Instagram accounts, with previews, API quota display and per-platform results.
+- Business listings, verification, moderation and analytics.
 
 ## Application screenshots
 
-These are captures of the original Next.js admin interface running in an isolated local demonstration with synthetic API responses and an offline font fallback. All contact details, article titles, activity counts and costs shown are fictional examples, not production results. Outbound network requests and write operations were blocked during the browser demo; no actual calls, emails or AI requests were made.
+These are captures of the original Next.js admin interface running in an isolated local demonstration with synthetic API responses and an offline font fallback. All contact details, article titles, activity counts and costs shown are fictional examples, not production results. External network requests and real writes were blocked during the browser demos; no actual calls, emails, AI-provider requests or social posts were made. The social studio additionally used local mock responses for generation and publication actions.
+
+### Social publishing studio — news to three platforms
+
+Select an editorial news item, request AI-assisted post copy, edit the main message and Instagram-specific caption, review suggested hashtags and previews, then submit to Facebook, LinkedIn and Instagram with one button.
+
+![News composer and one-click publishing](screenshots/09-social-news-composer.png)
+
+![Simulated per-platform publication results](screenshots/10-social-publication-result.png)
+
+The original UI was exercised end to end with an intercepted generation request and one intercepted publication request containing all three selected platforms. Drafts, artwork, account connections, quotas and successful results were simulated; no AI provider or social network was contacted and no content was posted. Both captures are marked as offline demos.
 
 ### Administrative workspace
 
@@ -67,6 +79,9 @@ flowchart LR
     G --> H[Discovery and news sources]
     G --> I[AI content processing]
     I --> J[Editorial review]
+    J --> K[Social composer]
+    K --> L[Facebook / LinkedIn / Instagram]
+    L --> M[Per-platform publication status]
 ```
 
 Voice workflows distinguish manual call initiation from conditional follow-up. News drafts go through review before publication.
