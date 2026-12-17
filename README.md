@@ -65,6 +65,16 @@ The original UI was exercised end to end with an intercepted generation request 
 
 ![RSS source management](screenshots/08-news-sources.png)
 
+### Business discovery and duplicate checks
+
+![Business discovery and duplicate checks](screenshots/11-business-discovery.png)
+
+### AI-assisted reply workbench
+
+![AI-assisted reply workbench](screenshots/12-ai-reply-studio.png)
+
+The original interface displays mock discovery results and three simulated response drafts. Quality warnings are produced by the UI; no businesses were imported, no provider contacted, and no replies posted.
+
 ## Architecture
 
 ```mermaid
